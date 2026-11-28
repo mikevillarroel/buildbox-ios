@@ -116,6 +116,7 @@
     <nav class="dl-apps" id="dl-apps">
       <a href="?app=buildbox" data-app="buildbox">BuildBox</a>
       <a href="?app=decryptonite" data-app="decryptonite">Decryptonite</a>
+      <a href="?app=tunnelbox" data-app="tunnelbox">TunnelBox</a>
       <a href="?app=layers" data-app="layers">Layers</a>
       <a href="?app=tendiemaker" data-app="tendiemaker">TendieMaker</a>
     </nav>
@@ -200,6 +201,22 @@
         "Sign in with your Apple ID to browse and download your purchased apps",
         "Decrypted IPAs save to the app, ready to share or sign in BuildBox",
         "Public beta — expect some rough edges"
+      ],
+      selfSign: false
+    },
+    tunnelbox: {
+      name: "TunnelBox",
+      icon: "assets/tunnelbox-icon.png",
+      version: "1.0.5",
+      size: "1.4 MB",
+      minOS: "iOS 17+",
+      ipa: "https://github.com/mikevillarroel/tunnelbox/releases/download/v1.0.5/TunnelBox-1.0.5.ipa",
+      fallback: "https://github.com/mikevillarroel/tunnelbox/releases/latest",
+      notes: [
+        "Your own loopback tunnel — your iPhone, talking to itself",
+        "No third-party VPN app needed",
+        "One tap to start, live probe status, and a clean log you can copy",
+        "The tunnel needs a developer-certificate signature to run"
       ],
       selfSign: false
     }
