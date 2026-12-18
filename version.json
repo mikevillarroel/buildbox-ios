@@ -1,9 +1,14 @@
 {
  "app": "BuildBox",
- "ipa_url": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
- "latest_version": "2.1.9",
+ "ipa_url": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+ "latest_version": "2.2.0",
  "notes": [
-  "Maintenance update"
+  "Rebuilt Sign page with Signing Identity card",
+  "Backup & Restore",
+  "Different-identity install warning",
+  "Versions everywhere, both tweak + app versions",
+  "Catalog Repos filter + Community Apps",
+  "12 gradient wallpapers, new alternate icons"
  ],
- "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=buildbox&v=2.1.9&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Fbuildbox-ios%2Freleases%2Fdownload%2Fv2.1.9%2FBuildBox-2.1.9.ipa&size=27.6+MB&notes=Maintenance+update"
+ "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=buildbox&v=2.2.0&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Fbuildbox-ios%2Freleases%2Fdownload%2Fv2.2.0%2FBuildBox-2.2.0.ipa&size=28.4+MB&notes=The+biggest+BuildBox+update+yet"
 }
